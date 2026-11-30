@@ -2,241 +2,339 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boris Cafe — Coffee, Putting Green & The 19th Hole</title>
-  <meta name="description" content="Boris Cafe: golf-inspired coffee bar with an indoor putting green. Fairway Brews coffee, matcha, pastries, pasta, ramyeon and cocktails. Coffee cart and space rental available.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Boris Cafe | Coffee, Indoor Putting Green &amp; Cocktails</title>
+  <meta name="description" content="Boris Cafe is a golf-inspired coffee bar with an indoor putting green. Fairway Brews coffee, matcha, pastries, pasta, ramyeon and buy-1-take-1 cocktails. Coffee cart and space rental for events.">
+  <meta name="theme-color" content="#22361f">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Boris Cafe">
   <meta property="og:title" content="Boris Cafe — Sip. Swing. Repeat.">
-  <meta property="og:description" content="Golf-inspired coffee bar with an indoor putting green.">
-  <meta name="theme-color" content="#2f4a2c">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232f4a2c'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%23f5f1e6'%3EB%3C/text%3E%3C/svg%3E">
+  <meta property="og:description" content="Golf-inspired coffee bar with an indoor putting green, signature cold-foam lattes and the 19th Hole cocktails.">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2322361f'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%23e9c46a'%3EB%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Outfit:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.webp" media="(min-width: 721px)">
+  <link rel="preload" as="image" href="assets/img/hero-mobile.webp" media="(max-width: 720px)">
   <link rel="stylesheet" href="assets/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Boris Cafe",
+    "description": "Golf-inspired coffee bar with an indoor putting green, specialty coffee, matcha, pastries, pasta, ramyeon and cocktails.",
+    "servesCuisine": ["Coffee", "Cafe", "Pastries", "Pasta"],
+    "currenciesAccepted": "PHP",
+    "hasMenu": "#menu",
+    "sameAs": ["https://www.facebook.com/boriscafeph/", "https://www.instagram.com/boriscafeph/"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#menu">Skip to menu</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav__inner">
-    <a href="#top" class="logo" aria-label="Boris Cafe home">BORIS<span>cafe</span></a>
-    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="nav-links" class="nav__links">
-      <a href="#menu">Menu</a>
-      <a href="#putting">Putting Green</a>
-      <a href="#events">Events</a>
-      <a href="#merch">Merch</a>
-      <a href="#visit" class="btn btn--small">Visit Us</a>
-    </nav>
-  </div>
-</header>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Boris Cafe home">
+        <span class="brand__word">BORIS</span><span class="brand__tag">cafe</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#putting">Putting Green</a>
+        <a href="#book">Events</a>
+        <a href="#merch">Merch</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn--gold nav__cta" href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Message us</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
 
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero__inner">
-      <div class="hero__copy">
-        <p class="eyebrow">Coffee · Putting Green · Cocktails</p>
-        <h1>Sip.<br>Swing.<br>Repeat.</h1>
-        <p class="lead">Golf-inspired coffee bar with our own indoor putting green. Grab a Fairway Brew, sink a few putts, and stay for the 19th Hole.</p>
-        <div class="hero__cta">
-          <a href="#menu" class="btn">See the Menu</a>
-          <a href="#putting" class="btn btn--ghost">Play a Round</a>
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <picture>
+        <source media="(max-width: 720px)" srcset="assets/img/hero-mobile.webp">
+        <img class="hero__bg" src="assets/img/hero.webp" alt="Boris Cafe interior with the indoor putting green and coffee bar" fetchpriority="high">
+      </picture>
+      <div class="hero__shade"></div>
+      <div class="hero__content wrap">
+        <p class="hero__kicker"><span>Coffee</span> · <span>Indoor Putting Green</span> · <span>Cocktails</span></p>
+        <h1 class="hero__title">
+          <span class="neon">Sip. Swing. Repeat.</span>
+          <span class="hero__line2">Fairway brews &amp; a putting green, under one roof.</span>
+        </h1>
+        <p class="hero__lede">Cold-foam lattes, ceremonial-grade matcha and our cheesebread-inspired Signature Latte. Grab a drink, take a putter, and stay for the 19th Hole.</p>
+        <div class="hero__ctas">
+          <a href="#menu" class="btn btn--gold btn--lg">See the menu</a>
+          <a href="#putting" class="btn btn--ghost btn--lg">Play a round</a>
         </div>
-      </div>
-      <div class="hero__art" aria-hidden="true">
-        <svg viewBox="0 0 400 400" class="green-svg">
-          <ellipse cx="200" cy="300" rx="180" ry="70" fill="#4f7a45"/>
-          <ellipse cx="200" cy="295" rx="160" ry="58" fill="#5f8f52"/>
-          <ellipse cx="250" cy="300" rx="14" ry="5" fill="#1d2e1b"/>
-          <line x1="250" y1="300" x2="250" y2="110" stroke="#f5f1e6" stroke-width="5" stroke-linecap="round"/>
-          <path d="M252 112 L322 135 L252 160 Z" fill="#e9c46a"/>
-          <circle cx="140" cy="292" r="11" fill="#fff" stroke="#d9d4c5" stroke-width="2"/>
-          <!-- cup -->
-          <g transform="translate(70 120)">
-            <path d="M0 0 h90 l-10 110 h-70 z" fill="#f5f1e6" stroke="#1d2e1b" stroke-width="4" stroke-linejoin="round"/>
-            <rect x="-4" y="-14" width="98" height="16" rx="5" fill="#2f4a2c"/>
-            <rect x="14" y="40" width="62" height="34" rx="4" fill="#2f4a2c"/>
-            <text x="45" y="63" font-family="Lilita One, sans-serif" font-size="17" fill="#f5f1e6" text-anchor="middle">BORIS</text>
-          </g>
-        </svg>
-        <div class="badge">Wednesday<br><strong>Sip ’n Sink</strong><br>Free 30 mins putting</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HIGHLIGHTS -->
-  <section class="strip">
-    <div class="wrap strip__inner">
-      <div><strong>Fairway Brews</strong><span>Specials, classics & twisted classics</span></div>
-      <div><strong>Beyond the Greens</strong><span>Matcha, tsokolate, fizz & fruit tea</span></div>
-      <div><strong>Indoor Putting</strong><span>30 mins from ₱75</span></div>
-      <div><strong>The 19th Hole</strong><span>Cocktails · buy 1, take 1</span></div>
-    </div>
-  </section>
-
-  <!-- MENU -->
-  <section class="section" id="menu">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Menu</p>
-        <h2>What’s on the course</h2>
-        <p class="muted">All prices in Philippine Peso (₱).
-          <span class="legend"><span class="tag tag--best">Best Seller</span> <span class="tag tag--fave">Barista’s Fave</span></span>
-        </p>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="Menu categories"></div>
-      <div class="menu" id="menu-panel" role="tabpanel" aria-live="polite"></div>
-      <noscript><p>Please enable JavaScript to view our menu, or see it on <a href="https://canva.link/boriscafemenu">Canva</a>.</p></noscript>
-    </div>
-  </section>
-
-  <!-- PUTTING -->
-  <section class="section section--green" id="putting">
-    <div class="wrap two-col">
-      <div>
-        <p class="eyebrow eyebrow--light">Golf Putting</p>
-        <h2>Take your shot on our green</h2>
-        <p>Our indoor putting course is open to everyone — bring the barkada, the kids, or your coffee.</p>
-        <ul class="price-list price-list--light">
-          <li><span>Adults · 30 minutes</span><span>₱100 / person</span></li>
-          <li><span>Kids (12 y.o. & below) · 30 minutes</span><span>₱75 / person</span></li>
-          <li><span>Golf club rental <small>(with 2 balls)</small></span><span>₱100 / club</span></li>
+        <ul class="hero__facts">
+          <li><strong>From ₱75 / 30 min</strong><span>Indoor golf putting</span></li>
+          <li><strong>Wednesdays</strong><span>Free putting with any drink</span></li>
+          <li><strong>Buy 1, Take 1</strong><span>Cocktails at the 19th Hole</span></li>
         </ul>
       </div>
-      <div class="promo-card">
-        <p class="promo-card__kicker">Every Wednesday</p>
-        <h3>Sip ’n Sink</h3>
-        <p><strong>FREE 30 minutes putting time</strong> for every drink purchase.</p>
-        <svg viewBox="0 0 120 60" aria-hidden="true" class="promo-card__art"><ellipse cx="60" cy="48" rx="56" ry="10" fill="#5f8f52"/><ellipse cx="82" cy="48" rx="6" ry="2.5" fill="#1d2e1b"/><line x1="82" y1="48" x2="82" y2="6" stroke="#2f4a2c" stroke-width="2.5"/><path d="M83 7 L104 14 L83 21Z" fill="#e9c46a"/><circle cx="34" cy="44" r="5" fill="#fff" stroke="#bbb"/></svg>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Fairway Brews</span><i>⛳</i><span>Beyond the Greens</span><i>⛳</i><span>Cold Foam Everything</span><i>⛳</i><span>Indoor Putting</span><i>⛳</i><span>Sip ’n Sink Wednesdays</span><i>⛳</i><span>The 19th Hole</span><i>⛳</i><span>Coffee Cart for Events</span><i>⛳</i>
+        <span>Fairway Brews</span><i>⛳</i><span>Beyond the Greens</span><i>⛳</i><span>Cold Foam Everything</span><i>⛳</i><span>Indoor Putting</span><i>⛳</i><span>Sip ’n Sink Wednesdays</span><i>⛳</i><span>The 19th Hole</span><i>⛳</i><span>Coffee Cart for Events</span><i>⛳</i>
       </div>
     </div>
-  </section>
 
-  <!-- EVENTS -->
-  <section class="section" id="events">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Book Us</p>
-        <h2>Coffee on the course?</h2>
-        <p class="muted">Bring Boris to your personal and corporate events — or bring your event to Boris.</p>
+    <!-- ============ SIGNATURES ============ -->
+    <section class="section" id="signatures">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">The clubhouse favorites</p>
+          <h2>Start your round here</h2>
+        </header>
+        <div class="sig-grid">
+          <article class="sig reveal">
+            <div class="sig__img"><img src="assets/img/signature.webp" alt="Boris Signature Latte with golden cheese foam" loading="lazy" width="800" height="800"></div>
+            <span class="sig__tag">Best seller</span>
+            <div class="sig__body">
+              <h3>Boris Signature Latte</h3>
+              <p>Your fave cheesebread — now in coffee form. Our house latte crowned with a rich, golden cheese foam.</p>
+              <div class="sig__row"><span class="sig__sizes">Iced · 12oz / 16oz</span><span class="price">₱190–205</span></div>
+            </div>
+          </article>
+          <article class="sig reveal">
+            <div class="sig__img"><img src="assets/img/pink.webp" alt="Pink Meets Green strawberry matcha latte" loading="lazy" width="800" height="800"></div>
+            <span class="sig__tag">Barista’s fave</span>
+            <div class="sig__body">
+              <h3>Pink Meets Green</h3>
+              <p>Strawberry, matcha and oat milk, finished with matcha cold foam. Pretty enough to frame, too good to wait.</p>
+              <div class="sig__row"><span class="sig__sizes">Iced · 12oz / 16oz</span><span class="price">₱230–245</span></div>
+            </div>
+          </article>
+          <article class="sig reveal">
+            <div class="sig__img"><img src="assets/img/green.webp" alt="The indoor putting green at Boris Cafe" loading="lazy" width="800" height="800"></div>
+            <span class="sig__tag">Only at Boris</span>
+            <div class="sig__body">
+              <h3>A Round on the Green</h3>
+              <p>Our indoor putting course is open to everyone. Bring the barkada, the kids, or just your coffee.</p>
+              <div class="sig__row"><span class="sig__sizes">30 minutes</span><span class="price">₱75–100</span></div>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <div class="cards">
-        <article class="card card--wide">
-          <h3>Coffee Cart Package</h3>
-          <p class="muted">Max. 4 hours with 2 highly-trained baristas. Milk: dairy or oat. 8oz hot · 12oz iced.</p>
-          <div class="cart-grid">
-            <div>
-              <h4>Coffee</h4>
-              <p>Americano &amp; Cafe Latte (hot/iced), <strong>+ choose 3:</strong></p>
-              <ul class="dots">
-                <li>Spanish Latte (hot/iced)</li>
-                <li>Cafe Mocha (hot/iced)</li>
-                <li>Hazelnut Latte (hot/iced)</li>
-                <li>Dirty Horchata (hot/iced)</li>
-                <li>Sea Salt Latte (iced)</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Non-Coffee</h4>
-              <p><strong>Choose 3:</strong></p>
-              <ul class="dots">
-                <li>Horlicks (hot/iced)</li>
-                <li>Tsokolate (hot/iced)</li>
-                <li>Horchata (hot/iced)</li>
-                <li>Strawberry Sparkle (iced)</li>
-                <li>Matcha Latte (hot/iced)</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Rates</h4>
-              <ul class="price-list">
+    <!-- ============ HOW A ROUND GOES ============ -->
+    <section class="section round">
+      <div class="wrap round__grid">
+        <div class="round__copy">
+          <p class="eyebrow eyebrow--gold">Your scorecard</p>
+          <h2>Four holes to a perfect afternoon.</h2>
+          <p>Boris is a coffee bar first and a putting green right next to it. Order, play, and stay for the 19th hole — no handicap required.</p>
+          <a href="#menu" class="btn btn--gold">Browse the menu</a>
+        </div>
+        <ol class="layers">
+          <li><span class="layers__n">01</span><div><h3>Order a Fairway Brew</h3><p>Specials, classics and twisted classics — hot, or iced in 12oz and 16oz.</p></div></li>
+          <li><span class="layers__n">02</span><div><h3>Grab a putter</h3><p>Club rental is ₱100 with 2 balls. Bring your own if you’ve got a lucky one.</p></div></li>
+          <li><span class="layers__n">03</span><div><h3>Sink it</h3><p>30 minutes on the green from ₱75. Free with any drink every Wednesday.</p></div></li>
+          <li><span class="layers__n">04</span><div><h3>The 19th Hole</h3><p>Dirty Martini, Midnight Negroni or Vodka Sunrise — buy 1, take 1.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section" id="menu">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">The full menu</p>
+          <h2>What are you sipping today?</h2>
+          <p class="section__sub">Tap a size to see its price. All prices in Philippine pesos.</p>
+        </header>
+        <div class="menu__bar">
+          <div class="tabs" role="tablist" aria-label="Menu categories" data-tabs></div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span class="sr-only">Search the menu</span>
+            <input type="search" placeholder="Search matcha, biscoff, latte…" data-search autocomplete="off">
+          </label>
+        </div>
+        <div class="menu__grid" data-menu-grid aria-live="polite"></div>
+        <p class="menu__empty" data-menu-empty hidden>Nothing matches that — try “latte”, “matcha” or “cookie”.</p>
+        <div class="extras" data-extras></div>
+        <noscript><p>Please enable JavaScript to view our full menu.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ PUTTING ============ -->
+    <section class="section putting" id="putting">
+      <div class="wrap">
+        <header class="section__head section__head--light">
+          <p class="eyebrow eyebrow--gold">Golf putting</p>
+          <h2>Take your shot on our green.</h2>
+          <p class="section__sub">Thirty minutes on the indoor course — perfect between sips, birthdays and barkada hangouts.</p>
+        </header>
+        <div class="rate-grid">
+          <div class="rate reveal"><span class="rate__icon" aria-hidden="true">🏌️</span><h3>Adults</h3><p class="rate__price">₱100</p><p class="rate__unit">per person · 30 minutes</p></div>
+          <div class="rate reveal"><span class="rate__icon" aria-hidden="true">🧒</span><h3>Kids</h3><p class="rate__price">₱75</p><p class="rate__unit">12 y.o. &amp; below · 30 minutes</p></div>
+          <div class="rate reveal"><span class="rate__icon" aria-hidden="true">⛳</span><h3>Club rental</h3><p class="rate__price">₱100</p><p class="rate__unit">per club · 2 balls included</p></div>
+        </div>
+        <div class="promo reveal">
+          <span class="promo__day">Every Wednesday</span>
+          <div><h3>Sip ’n Sink</h3><p>FREE 30 minutes putting time for every drink purchase.</p></div>
+          <a href="#menu" class="btn btn--flag">Pick a drink</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOK US ============ -->
+    <section class="section" id="book">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Coffee on the course?</p>
+          <h2>Bring Boris to your event.</h2>
+          <p class="section__sub">Coffee cart for personal and corporate events, the whole cafe for your private party, or a stall at our pop-up.</p>
+        </header>
+        <div class="book-grid">
+          <article class="book reveal">
+            <div class="book__img"><img src="assets/img/cart.webp" alt="Boris Cafe coffee cart illustration" loading="lazy" width="800" height="600"></div>
+            <div class="book__body">
+              <h3>Coffee Cart Package</h3>
+              <p>Up to 4 hours with 2 highly-trained baristas. Dairy or oat milk. 8oz hot · 12oz iced.</p>
+              <div class="picks">
+                <div><b>Coffee</b>Americano &amp; Cafe Latte + choose 3:<ul><li>Spanish Latte</li><li>Cafe Mocha</li><li>Hazelnut Latte</li><li>Dirty Horchata</li><li>Sea Salt Latte (iced)</li></ul></div>
+                <div><b>Non-coffee</b>Choose 3:<ul><li>Horlicks</li><li>Tsokolate</li><li>Horchata</li><li>Strawberry Sparkle (iced)</li><li>Matcha Latte</li></ul></div>
+              </div>
+              <ul class="plist">
                 <li><span>50 cups</span><span>₱8,000</span></li>
                 <li><span>100 cups</span><span>₱15,000</span></li>
                 <li><span>Additional 25 cups</span><span>₱4,000</span></li>
                 <li><span>Additional drink option</span><span>₱500 / flavor</span></li>
                 <li><span>Customized stickers</span><span>₱10 / cup</span></li>
               </ul>
-              <p class="fine">Transportation fees not included.</p>
+              <p><small>Transportation fees not included.</small></p>
+              <a class="btn btn--gold" href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Book the cart</a>
             </div>
-          </div>
-        </article>
+          </article>
+          <article class="book reveal">
+            <div class="book__img"><img src="assets/img/space.webp" alt="Sketch of the Boris Cafe space with the putting green" loading="lazy" width="800" height="600"></div>
+            <div class="book__body">
+              <h3>Cafe Space Rent</h3>
+              <p class="book__big">₱4,000</p>
+              <p>2 hours, fully consumable on food and drinks. Seats up to <b>25 pax</b> — putting green included in the vibe.</p>
+              <p>Great for birthdays, team hangouts, launches and intimate celebrations.</p>
+              <a class="btn btn--gold" href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Reserve the space</a>
+            </div>
+          </article>
+          <article class="book reveal">
+            <div class="book__img"><img src="assets/img/popup.webp" alt="Window station for the Spotlight Pop-Up flea market" loading="lazy" width="800" height="600"></div>
+            <div class="book__body">
+              <h3>Spotlight Pop-Up</h3>
+              <p>Sell your brand at our flea market.</p>
+              <ul class="plist">
+                <li><span>Window Station <small>· 4ft × 3ft</small></span><span>max 3</span></li>
+                <li><span>Merch Stand Station <small>· 4ft × 4ft</small></span><span>max 2</span></li>
+              </ul>
+              <p>Window Station comes with tables and chairs; for the Merch Stand, bring your own table (max 4ft). Daily fee depends on electricity use — message us for rates.</p>
+              <a class="btn btn--gold" href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Apply as merchant</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <article class="card">
-          <h3>Cafe Space Rent</h3>
-          <p class="big">₱4,000</p>
-          <p>2 hours, fully consumable.</p>
-          <p class="muted">Seating capacity: 25 pax — putting green included in the vibe.</p>
-        </article>
-
-        <article class="card">
-          <h3>Spotlight Pop-Up</h3>
-          <p>Sell your brand at our flea market.</p>
-          <ul class="dots">
-            <li><strong>Window Station</strong> — 4ft × 3ft per merchant, max 3 merchants. Tables &amp; chairs provided.</li>
-            <li><strong>Merch Stand Station</strong> — 4ft × 4ft per merchant, max 2 merchants. Bring your own table (max 4ft).</li>
+    <!-- ============ MERCH ============ -->
+    <section class="section merch" id="merch">
+      <div class="wrap merch__grid">
+        <figure class="merch__photo reveal"><img src="assets/img/merch.webp" alt="Boris Cafe Dri-FIT printed shirts: Too hot to putt, Putt your cares behind, Sip Swing Repeat" loading="lazy" width="900" height="760"></figure>
+        <div>
+          <p class="eyebrow">Pro shop</p>
+          <h2>Putt your cares behind.</h2>
+          <p class="section__sub" style="margin-left:0">Take a little Boris home. Available in-store.</p>
+          <ul class="plist merch__list">
+            <li><span>Dri-FIT Printed Shirts</span><span>₱500</span></li>
+            <li><span>Dri-FIT Sports Crop Top</span><span>₱500</span></li>
+            <li><span>Cap / Bucket Hat</span><span>₱275</span></li>
+            <li><span>Umbrella</span><span>₱195</span></li>
+            <li><span>Sticker Pad <small>(10 matte stickers)</small></span><span>₱50</span></li>
           </ul>
-          <p class="muted">Daily fee depends on electricity use — message us for rates.</p>
-        </article>
+        </div>
       </div>
+    </section>
 
-      <div class="center">
-        <a class="btn" href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Inquire on Facebook</a>
+    <!-- ============ VISIT ============ -->
+    <section class="section visit" id="visit">
+      <div class="wrap visit__grid">
+        <div>
+          <p class="eyebrow eyebrow--gold">Come say hi</p>
+          <h2>See you on the green.</h2>
+          <p>For directions, opening hours, bookings and our latest promos, message us on Facebook or Instagram — we reply fast.</p>
+        </div>
+        <div class="social">
+          <a href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.6V14h2.8v8z"/></svg>
+            <span><b>Boris Cafe</b><small>facebook.com/boriscafeph</small></span>
+          </a>
+          <a href="https://www.instagram.com/boriscafeph/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            <span><b>@boriscafeph</b><small>Instagram</small></span>
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- MERCH -->
-  <section class="section section--cream" id="merch">
-    <div class="wrap">
-      <div class="section__head">
-        <p class="eyebrow">Pro Shop</p>
-        <h2>Merch</h2>
-        <p class="muted">“Putt your cares behind.” Available in-store.</p>
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="wrap faq__wrap">
+        <header class="section__head">
+          <p class="eyebrow">Good to know</p>
+          <h2>Questions? We’ve got answers.</h2>
+        </header>
+        <div class="faq__list">
+          <details><summary>Do I need to know how to play golf?</summary><p>Not at all. Our indoor putting green is for everyone — first-timers, kids and pros. Just grab a putter and have fun.</p></details>
+          <details><summary>How much is the putting green?</summary><p>₱100 per adult and ₱75 per kid (12 y.o. and below) for 30 minutes. Club rental is ₱100 per club and comes with 2 balls.</p></details>
+          <details><summary>What is Sip ’n Sink Wednesday?</summary><p>Every Wednesday, you get 30 minutes of putting time for free with every drink you buy.</p></details>
+          <details><summary>Do you have non-dairy milk?</summary><p>Yes. Our matcha drinks use oat milk by default (almond +₱10). For other drinks you can swap to oat milk (+₱40) or almond milk (+₱50).</p></details>
+          <details><summary>Can I book the cafe for a private event?</summary><p>Yes — the whole cafe is ₱4,000 for 2 hours, fully consumable, and seats up to 25. Message us on Facebook to reserve a date.</p></details>
+          <details><summary>Do you cater events outside the cafe?</summary><p>Our Coffee Cart Package brings 2 baristas to your venue for up to 4 hours. 50 cups is ₱8,000 and 100 cups is ₱15,000 (transportation not included).</p></details>
+          <details><summary>Do you serve alcohol?</summary><p>Yes — the 19th Hole has a Dirty Martini, Midnight Negroni and Vodka Sunrise at ₱400, buy 1, take 1. You can also spike any Fruit Fizz for +₱100 per shot.</p></details>
+        </div>
       </div>
-      <div class="merch">
-        <div class="merch__item"><span class="merch__icon" aria-hidden="true">👕</span><h3>Dri-FIT Printed Shirts</h3><p>₱500</p></div>
-        <div class="merch__item"><span class="merch__icon" aria-hidden="true">🏃</span><h3>Dri-FIT Sports Crop Top</h3><p>₱500</p></div>
-        <div class="merch__item"><span class="merch__icon" aria-hidden="true">🧢</span><h3>Cap / Bucket Hat</h3><p>₱275</p></div>
-        <div class="merch__item"><span class="merch__icon" aria-hidden="true">☂️</span><h3>Umbrella</h3><p>₱195</p></div>
-        <div class="merch__item"><span class="merch__icon" aria-hidden="true">✨</span><h3>Sticker Pad</h3><p>₱50 <small>(10 matte stickers)</small></p></div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- VISIT -->
-  <section class="section section--green" id="visit">
-    <div class="wrap visit">
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="checker" aria-hidden="true"></div>
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand" aria-label="Boris Cafe home"><span class="brand__word">BORIS</span><span class="brand__tag">cafe</span></a>
+        <p>Golf-inspired coffee bar with an indoor putting green. Fairway brews, matcha, bites and the 19th Hole.</p>
+      </div>
       <div>
-        <p class="eyebrow eyebrow--light">Visit Us</p>
-        <h2>See you on the green</h2>
-        <p>For location, opening hours, bookings and the latest promos, message us on our socials.</p>
+        <h3>Explore</h3>
+        <ul class="footer__links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#putting">Putting green</a></li>
+          <li><a href="#book">Events &amp; bookings</a></li>
+          <li><a href="#merch">Merch</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
       </div>
-      <div class="social">
-        <a href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener" class="social__btn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg>
-          <span>Boris Cafe<small>facebook.com/boriscafeph</small></span>
-        </a>
-        <a href="https://www.instagram.com/boriscafeph/" target="_blank" rel="noopener" class="social__btn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 0 0 12 7.2zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zM17 6a1.1 1.1 0 1 0 0 2.3A1.1 1.1 0 0 0 17 6zM21.9 7.9c-.1-1.6-.4-3-1.6-4.2S17.7 2.2 16.1 2.1C14.4 2 9.6 2 7.9 2.1 6.3 2.2 4.9 2.5 3.7 3.7S2.2 6.3 2.1 7.9C2 9.6 2 14.4 2.1 16.1c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.7.1 6.5.1 8.2 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.7.1-6.5 0-8.2zM19.8 18a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4A3.3 3.3 0 0 1 4.2 18c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.1 4.2C7.4 3.7 10.5 3.8 12 3.8s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></svg>
-          <span>@boriscafeph<small>Instagram</small></span>
-        </a>
+      <div>
+        <h3>Follow along</h3>
+        <ul class="footer__links">
+          <li><a href="https://www.facebook.com/boriscafeph/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/boriscafeph/" target="_blank" rel="noopener">Instagram · @boriscafeph</a></li>
+        </ul>
       </div>
     </div>
-  </section>
-</main>
+    <p class="footer__legal wrap">© <span data-year>2026</span> Boris Cafe · Sip. Swing. Repeat. · Prices in PHP and subject to change.</p>
+  </footer>
 
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <a href="#top" class="logo logo--light">BORIS<span>cafe</span></a>
-    <p>© <span id="year"></span> Boris Cafe · Sip. Swing. Repeat.</p>
-  </div>
-</footer>
-
-<script src="assets/menu.js"></script>
-<script src="assets/app.js"></script>
+  <script src="assets/menu.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

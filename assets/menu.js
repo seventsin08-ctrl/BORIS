@@ -12,16 +12,16 @@ window.BORIS_MENU = {
     sub: "Coffee",
     groups: [
       {
-        name: "Specials",
+        name: "Specials", img: "coffee",
         cols: ["", "Iced 12oz", "Iced 16oz"],
         items: [
-          { name: "Boris Signature Latte", desc: "Your fave cheesebread — now in coffee form", prices: [null, 190, 205], tag: "best" },
+          { name: "Boris Signature Latte", img: "signature", desc: "Your fave cheesebread — now in coffee form", prices: [null, 190, 205], tag: "best" },
           { name: "Caramel Sunrise", desc: "Espresso + orange fizz + caramel", prices: [null, 180, 195] },
           { name: "Yuzu Eclipse", desc: "Espresso + yuzu fizz + plain cold foam", prices: [null, 205, 220] }
         ]
       },
       {
-        name: "Classics",
+        name: "Classics", img: "coffee",
         cols: ["Hot 8oz", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Americano", desc: "Espresso + water", prices: [115, 140, 155] },
@@ -35,15 +35,15 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Guilty Pleasure",
+        name: "Guilty Pleasure", img: "biscoff",
         cols: ["", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Pistachio Triple Mocha", desc: "Espresso + milk + pure cacao tablea + dark choco + white choco + pistachio cold foam", prices: [null, 215, 230] },
-          { name: "Biscoff Overload", desc: "Espresso + milk + Biscoff sauce + Biscoff cold foam + Biscoff biscuit", prices: [null, 215, 230], tag: "best" }
+          { name: "Biscoff Overload", img: "biscoff", desc: "Espresso + milk + Biscoff sauce + Biscoff cold foam + Biscoff biscuit", prices: [null, 215, 230], tag: "best" }
         ]
       },
       {
-        name: "Twisted Classics",
+        name: "Twisted Classics", img: "americano",
         cols: ["Hot 8oz", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Peach Americano", desc: "Espresso + water + peach", prices: [null, 170, 185], tag: "fave" },
@@ -86,12 +86,12 @@ window.BORIS_MENU = {
     sub: "Non-Coffee",
     groups: [
       {
-        name: "Matcha",
+        name: "Matcha", img: "matcha",
         note: "Default milk: oat · Sub almond milk +10",
         cols: ["Hot 8oz", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Matcha Oat Latte", desc: "Matcha + oat milk", prices: [170, 195, 210], tag: "best" },
-          { name: "Pink Meets Green", desc: "Strawberry + matcha + oat milk + matcha cold foam", prices: [null, 230, 245], tag: "fave" },
+          { name: "Pink Meets Green", img: "pink", desc: "Strawberry + matcha + oat milk + matcha cold foam", prices: [null, 230, 245], tag: "fave" },
           { name: "Mango on the Green", desc: "Mango + matcha + oat milk + matcha cold foam", prices: [null, 230, 245] },
           { name: "Matcha Pistachio Dream", desc: "Matcha + oat milk + white chocolate + pistachio cold foam", prices: [null, 230, 245], tag: "fave" },
           { name: "Coco Matcha", desc: "Matcha + coconut water + matcha cold foam", prices: [null, 180, 195] },
@@ -100,7 +100,7 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Traditional",
+        name: "Traditional", img: "tsokolate",
         cols: ["Hot 8oz", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Tsokolate", desc: "Pure cacao tablea + milk", prices: [100, 125, 140] },
@@ -110,7 +110,7 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Drink Your Dessert",
+        name: "Drink Your Dessert", img: "dessert",
         cols: ["", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Biscoff Horlicks", desc: "Horlicks + milk + Biscoff cold foam + Biscoff biscuit", prices: [null, 170, 185], tag: "best" },
@@ -121,7 +121,7 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Fruit Fizz",
+        name: "Fruit Fizz", img: "fizz",
         note: "Make it spiked +100 / shot",
         cols: ["", "Iced 12oz", "Iced 16oz"],
         items: [
@@ -131,7 +131,7 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Iced Shaken Fruit Tea",
+        name: "Iced Shaken Fruit Tea", img: "fizz",
         cols: ["", "Iced 12oz", "Iced 16oz"],
         items: [
           { name: "Yuzu Tea", prices: [null, 155, 170] },
@@ -147,7 +147,7 @@ window.BORIS_MENU = {
     sub: "Pastries · Flat Bread · Pasta · Ramyeon",
     groups: [
       {
-        name: "Pastries",
+        name: "Pastries", img: "pastries",
         items: [
           { name: "Sea Salt Brownies", price: 95 },
           { name: "Biscoff Cookie", price: 95 },
@@ -157,21 +157,21 @@ window.BORIS_MENU = {
         ]
       },
       {
-        name: "Flat Bread",
+        name: "Flat Bread", img: "flatbread",
         items: [
           { name: "Bacon & Sausage", price: 105 },
           { name: "Cheesy Pesto", price: 105 }
         ]
       },
       {
-        name: "Pasta",
+        name: "Pasta", img: "pasta",
         items: [
           { name: "Carbonara", price: 195 },
           { name: "Chicken Pesto", price: 195 }
         ]
       },
       {
-        name: "Ramyeon",
+        name: "Ramyeon", img: "ramyeon",
         note: "With cheese, egg & nori — ₱240 without drink · ₱190 with a drink (except alcoholic drinks)",
         items: [
           { name: "Noodle Soup", desc: "Mild spicy" },
@@ -197,7 +197,7 @@ window.BORIS_MENU = {
     sub: "Buy 1, Take 1",
     groups: [
       {
-        name: "Cocktails · Buy 1, Take 1",
+        name: "Cocktails · Buy 1, Take 1", img: "cocktails",
         items: [
           { name: "Dirty Martini", desc: "Sweet & creamy with a kick", price: 400 },
           { name: "Midnight Negroni", desc: "Make your negroni dirty", price: 400 },
